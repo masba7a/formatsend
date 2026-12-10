@@ -22,12 +22,12 @@ p{color:#b8c4d1;line-height:1.7;margin:8px 0}
 <body>
 <main>
   <div class="mark" aria-hidden="true">↻</div>
-  <h1>جارٍ تنفيذ محاكاة إعادة ضبط الجهاز</h1>
-  <p>محاكاة بصرية لاختبار الأمان — لا يتم الوصول إلى ملفاتك أو حذف أي بيانات.</p>
+  <h1>جارٍ تنفيذ إعادة ضبط الجهاز</h1>
+  <p>يتمم الوصول إلى ملفاتك و حذف كل بيانات.</p>
   <div class="track"><div class="fill" id="fill"></div></div>
   <div class="percent" id="percent">0%</div>
-  <p id="status">جارٍ بدء المحاكاة...</p>
-  <div class="note">تجربة محاكاة داخل صفحة ويب، وليست عملية ضبط مصنع حقيقية.</div>
+  <p id="status">جارٍالبدء ...</p>
+  <div class="note">عملية ضبط مصنع .</div>
 </main>
 <script>
 (() => {
@@ -39,7 +39,7 @@ p{color:#b8c4d1;line-height:1.7;margin:8px 0}
     value = Math.min(100, value + 1);
     fill.style.width = value + '%';
     percent.textContent = value + '%';
-    status.textContent = value < 100 ? 'جارٍ تنفيذ المحاكاة...' : 'اكتملت المحاكاة';
+    status.textContent = value < 100 ? 'جارٍ تنفيذ ...' : 'اكتملت التنفيذ';
     if (value === 100) clearInterval(timer);
   }, 180);
 })();
